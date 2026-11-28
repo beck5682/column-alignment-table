@@ -1,6 +1,6 @@
 {
   "name": "column-alignment-table",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turns rows of cells into text columns with set padding, alignment, and separators.",
   "type": "module",
   "main": "src/index.js",
